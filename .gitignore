@@ -1,18 +1,23 @@
-text
-# Временные файлы компиляции Arduino
+# Arduino build artifacts
+*.hex
+*.elf
+*.bin
+*.eep
+*.map
 build/
-bin/
-obj/
+*.o
+*.d
 
-# Настройки локальных редакторов
-.vscode/
-.idea/
-*.suo
-*.user
-*.userosscache
-*.sln.docstates
-
-# Логи и временные файлы ОС
-*.log
+# OS files
 .DS_Store
 Thumbs.db
+
+# IDE / editor files
+.arduino/
+.vscode/
+.idea/
+
+# Temporary
+*.tmp
+*.bak
+*~
